@@ -1,0 +1,550 @@
+[
+ {
+  "slug": "africa-desk",
+  "name": "Africa Desk",
+  "group": "Internasjonale desker",
+  "text": "Overall, Africa represents a broad spectre of business opportunities that both should and must be exploited in order to create growth. However, doing business in Africa also represents risks, and preventive work, expertise and experience are necessary to manage the African market.",
+  "image": "/img/areas/africa-desk.jpg",
+  "count": 0,
+  "contacts": []
+ },
+ {
+  "slug": "arbeidsrett",
+  "name": "Arbeidsrett",
+  "group": "Regulatorisk og offentlig",
+  "text": "Arbeidsrett handler om mennesker, ledelse og endring. I SANDS kombinerer vi juridisk presisjon med solid forståelse for hvordan arbeidsrettslige spørsmål påvirker virksomheter i praksis.",
+  "image": "/img/areas/arbeidsrett.jpg",
+  "count": 23,
+  "contacts": [
+   "espen-johannessen",
+   "henning-m-heitmann",
+   "maria-elena-kvalen",
+   "marianne-kartum"
+  ]
+ },
+ {
+  "slug": "bank-og-finans",
+  "name": "Bank og finans",
+  "group": "Transaksjoner og finans",
+  "text": "SANDS bistår med rådgivning innen alle sentrale områder innenfor finansiering. Vi rådgir norske og internasjonale banker, finansinstitusjoner, investeringsselskaper og låntakere i ulike bransjer. Available and service minded, knows the industry and the customer.",
+  "image": "/img/areas/bank-og-finans.jpg",
+  "count": 6,
+  "contacts": [
+   "jorn-snorre-ovstedal",
+   "marit-e-kirkhusmo",
+   "stein-hegdal",
+   "odd-moe"
+  ]
+ },
+ {
+  "slug": "compliance-og-risk-management",
+  "name": "Compliance og Risk management",
+  "group": "Tvister og gransking",
+  "text": "SANDS er et av Norges ledende advokatfirmaer innen compliance og risk management, bestående av et svært sterkt og velrenommert fagmiljø. Våre spesialister er kommersielle rådgivere og \"trusted advisors\" for blant annet styrer og toppledelse.",
+  "image": "/img/areas/compliance-og-risk-management.jpg",
+  "count": 12,
+  "contacts": [
+   "espen-johannessen",
+   "lennart-garnes",
+   "marianne-kartum",
+   "marit-e-kirkhusmo"
+  ]
+ },
+ {
+  "slug": "datasenter",
+  "name": "Datasenter",
+  "group": "Eiendom, bygg og infrastruktur",
+  "text": "Datasentre er en av Norges raskest voksende infrastrukturbransjer, drevet av etterspørselen etter datakapasitet og kunstig intelligens. SANDS har et dedikert datasenterteam som forener juridisk spisskompetanse med dyp bransjeinnsikt – og gir råd som er juridisk solide og kommersielt treffsikre.",
+  "image": "/img/areas/datasenter.jpg",
+  "count": 11,
+  "contacts": [
+   "alf-oystein-skudal",
+   "christian-hartmann",
+   "corinne-silden-stephensen",
+   "jonathan-kjerschow"
+  ]
+ },
+ {
+  "slug": "defence-security",
+  "name": "Defence & Security",
+  "group": "Hav, energi og industri",
+  "text": "Når forsvarskontrakter blir komplekse, velges erfaring. SANDS har ledende kompetanse innen forsvarsanskaffelser, forsvarskontrakter og tvister, og inngående kjennskap til Forsvarets praksis og beslutningsprosesser. SANDS har lang erfaring med å bistå klienter i forsvars- og sikkerhetssektoren.",
+  "image": "/img/areas/defence-security.jpg",
+  "count": 8,
+  "contacts": [
+   "andreas-fuglesang",
+   "kjersti-holum-karlstrom",
+   "lars-berge-andersen",
+   "stein-hegdal"
+  ]
+ },
+ {
+  "slug": "eiendom",
+  "name": "Eiendom",
+  "group": "Eiendom, bygg og infrastruktur",
+  "text": "SANDS er totalleverandør av juridiske tjenester innenfor eiendom. Som et av Norges ledende juridiske miljøer på feltet bistår vi eiendomsbesittere, utviklere, investorer, syndikater, offentlige myndigheter, meglerhus, sameier og internasjonale aktører.",
+  "image": "/img/areas/eiendom.jpg",
+  "count": 24,
+  "contacts": [
+   "andreas-fuglesang",
+   "borge-nygardshaug",
+   "christian-hartmann",
+   "hege-birkeland-ersdal"
+  ]
+ },
+ {
+  "slug": "ekspropriasjon-og-skjonn",
+  "name": "Ekspropriasjon og skjønn",
+  "group": "Regulatorisk og offentlig",
+  "text": "Eiere og rettighetshavere i eiendommer som blir utsatt for et inngrep (fredning, ekspropriasjon) har krav på erstatning for det økonomiske tap de påføres som følge av vedtaket. I samsvar med skjønnslovens regler plikter eksproprianten å dekke grunneierens utgifter til juridisk og sakkyndig bistand.",
+  "image": "/img/areas/ekspropriasjon-og-skjonn.jpg",
+  "count": 3,
+  "contacts": [
+   "bjorn-stordrange",
+   "odd-walther-moi",
+   "bjorn-tore-steffensen"
+  ]
+ },
+ {
+  "slug": "ekstern-varslingskanal",
+  "name": "Ekstern varslingskanal",
+  "group": "Tvister og gransking",
+  "text": "Med varsling menes det å si ifra om kritikkverdige forhold i virksomheten. Varsling kan skje internt i virksomheten, til myndighetene, eller via en ekstern varslingskanal som virksomheten selv tilrettelegger for.",
+  "image": "/img/areas/ekstern-varslingskanal.jpg",
+  "count": 0,
+  "contacts": []
+ },
+ {
+  "slug": "entreprise",
+  "name": "Entreprise",
+  "group": "Eiendom, bygg og infrastruktur",
+  "text": "SANDS er et av landets største og tyngste miljøer for entrepriserett. Våre erfarne advokater arbeider med store nasjonale, internasjonale og lokale prosjekter innen bygg og anlegg.",
+  "image": "/img/areas/entreprise.jpg",
+  "count": 49,
+  "contacts": [
+   "alf-johan-knag",
+   "bjorn-ivar-bendiksen",
+   "corinne-silden-stephensen",
+   "eirik-birkelund"
+  ]
+ },
+ {
+  "slug": "eu-eos-og-konkurranserett",
+  "name": "EU, EØS og konkurranserett",
+  "group": "Regulatorisk og offentlig",
+  "text": "SANDS’ EU-, EØS- og konkurranserettsadvokater gir råd og bistand innenfor konkurranserett, statsstøtte og generell EU-/EØS-rett.",
+  "image": "/img/areas/eu-eos-og-konkurranserett.jpg",
+  "count": 6,
+  "contacts": [
+   "lennart-garnes",
+   "oscar-johannes-oksavik",
+   "robin-alexander-kunze",
+   "hedda-loftesnes-skaar"
+  ]
+ },
+ {
+  "slug": "fiskeri-og-oppdrett",
+  "name": "Fiskeri og oppdrett",
+  "group": "Hav, energi og industri",
+  "text": "Vi er en ledende juridisk rådgiver innen fiskeri og oppdrett. Begge næringene og deres verdikjeder er i rivende utvikling, og det kreves stadig stødigere juridisk rådgivning for å sikre vekst og utvikling.",
+  "image": "/img/areas/fiskeri-og-oppdrett.jpg",
+  "count": 6,
+  "contacts": [
+   "bjorn-ivar-bendiksen",
+   "erik-meyer-lampe",
+   "halfdan-mellbye",
+   "olav-egil-midtgaard"
+  ]
+ },
+ {
+  "slug": "fornybar-energi",
+  "name": "Fornybar energi",
+  "group": "Hav, energi og industri",
+  "text": "Vi er et team av erfarne juridiske eksperter med fokus på fornybarbransjen, energiprosjekter og energiomstillingen.",
+  "image": "/img/areas/fornybar-energi.jpg",
+  "count": 10,
+  "contacts": [
+   "alf-oystein-skudal",
+   "guy-leonard",
+   "lars-berge-andersen",
+   "maren-strandevold"
+  ]
+ },
+ {
+  "slug": "forsikring-erstatning-og-ansvar",
+  "name": "Forsikring, Erstatning og Ansvar",
+  "group": "Tvister og gransking",
+  "text": "SANDS er et av Norges ledende advokatfirmaer innen forsikring, erstatning og ansvar.",
+  "image": "/img/areas/forsikring-erstatning-og-ansvar.jpg",
+  "count": 10,
+  "contacts": [
+   "caterina-haland-gaeta",
+   "christian-kjellby-nesset",
+   "andreas-gothe-schultz",
+   "fredrik-lunde-nyland"
+  ]
+ },
+ {
+  "slug": "german-desk",
+  "name": "German Desk",
+  "group": "Internasjonale desker",
+  "text": "Tyskland er en av Norges viktigste handelspartnere. Som det største markedet i EU og med stor økonomisk, politisk og kulturell tyngde, er Tyskland et interessant og viktig eksportmarked for mange norske bedrifter som søker utover egne landegrenser på jakt etter nye kunder og samarbeidspartnere.",
+  "image": "/img/areas/german-desk.jpg",
+  "count": 4,
+  "contacts": [
+   "petter-bjerke",
+   "stein-hegdal",
+   "max-hoines-scriba",
+   "robin-alexander-kunze"
+  ]
+ },
+ {
+  "slug": "global-construction-desk",
+  "name": "Global Construction Desk",
+  "group": "Internasjonale desker",
+  "text": "Norway experiences an exceptional boom in new infrastructure projects – projects which are attractive to a wide range of companies from the global construction industry.",
+  "image": "/img/areas/global-construction-desk.jpg",
+  "count": 4,
+  "contacts": [
+   "tor-anthon-christiansen",
+   "vidar-johnsen",
+   "tommy-arnulf",
+   "max-hoines-scriba"
+  ]
+ },
+ {
+  "slug": "gransking",
+  "name": "Gransking",
+  "group": "Tvister og gransking",
+  "text": "SANDS er et av Norges ledende advokatfirmaer innen gransking og compliance. Vi bistår med gransking og håndtering av kriser i alle faser – ved uforutsette hendelser, mistanker om kritikkverdige forhold, varsler og andre situasjoner hvor sakens faktiske forhold kan ligge skjult.",
+  "image": "/img/areas/gransking.jpg",
+  "count": 10,
+  "contacts": [
+   "maria-elena-kvalen",
+   "marianne-kartum",
+   "thorkil-h-aschehoug",
+   "tor-erik-heggoy"
+  ]
+ },
+ {
+  "slug": "immaterialrett",
+  "name": "Immaterialrett",
+  "group": "Teknologi og immaterialrett",
+  "text": "I en tid der innovasjon, teknologi og merkevarer utgjør kjernen i virksomheters verdiskaping, er immaterielle rettigheter blant de viktigste eiendelene ditt selskap har.",
+  "image": "/img/areas/immaterialrett.jpg",
+  "count": 11,
+  "contacts": [
+   "katrine-malmer-hovik",
+   "petter-bjerke",
+   "stein-erik-jahr-dahl",
+   "andreas-gothe-schultz"
+  ]
+ },
+ {
+  "slug": "infrastruktur-transport-og-signal-formalsbygg",
+  "name": "Infrastruktur – transport og signal-/formålsbygg",
+  "group": "Eiendom, bygg og infrastruktur",
+  "text": "Infrastruktur er bærebjelkene til samfunnet vårt. Bærekraftig industrialisering og innovasjon er helt nødvendig for at verden skal kunne tåle vårt stadig dypere avtrykk. En raskt voksende verdensbefolkning og klimaendringer fører til nye utfordringer som fremtidens infrastruktur skal takle.",
+  "image": "/img/areas/infrastruktur-transport-og-signal-formalsbygg.jpg",
+  "count": 2,
+  "contacts": [
+   "vidar-johnsen",
+   "tommy-arnulf"
+  ]
+ },
+ {
+  "slug": "kapitalforvaltning-og-private-equity",
+  "name": "Kapitalforvaltning og Private Equity",
+  "group": "Transaksjoner og finans",
+  "text": "Samtidig som investeringsaktiviteten i kapitalforvaltningsbransjen stadig øker, og investorenes fokus på teknologi og etiske og ansvarlige investeringer (ESG) blir viktigere, har bransjen blitt gjenstand for stadig mer omfattende regulering.",
+  "image": "/img/areas/kapitalforvaltning-og-private-equity.jpg",
+  "count": 3,
+  "contacts": [
+   "erik-lind",
+   "terje-gulbrandsen",
+   "erlend-huseby"
+  ]
+ },
+ {
+  "slug": "kapitalmarkeder",
+  "name": "Kapitalmarkeder",
+  "group": "Transaksjoner og finans",
+  "text": "SANDS’ kapitalmarkedsteam dekker alle typer kapitalmarkedstransaksjoner. Dette inkluderer både rettede emisjoner, fortrinnsrettsemisjoner og utstedelse av obligasjoner.",
+  "image": "/img/areas/kapitalmarkeder.jpg",
+  "count": 2,
+  "contacts": [
+   "terje-gulbrandsen",
+   "ane-dahlen"
+  ]
+ },
+ {
+  "slug": "kunstig-intelligens-ki",
+  "name": "Kunstig intelligens (KI)",
+  "group": "Teknologi og immaterialrett",
+  "text": "Kunstig intelligens endrer radikalt hvordan virksomheter arbeider, konkurrerer og skaper verdier. Samtidig reiser teknologien nye juridiske spørsmål som krever innsikt i både jussen og teknologien.",
+  "image": "/img/areas/kunstig-intelligens-ki.jpg",
+  "count": 0,
+  "contacts": []
+ },
+ {
+  "slug": "m-a",
+  "name": "M&A",
+  "group": "Transaksjoner og finans",
+  "text": "Fusjoner og oppkjøp er et komplekst juridisk felt der SANDS tilbyr kommersiell og effektiv juridisk rådgivning til norske og internasjonale klienter.",
+  "image": "/img/areas/m-a.jpg",
+  "count": 27,
+  "contacts": [
+   "alf-oystein-skudal",
+   "andreas-fuglesang",
+   "erik-lind",
+   "erik-meyer-lampe"
+  ]
+ },
+ {
+  "slug": "mekling",
+  "name": "Mekling",
+  "group": "Tvister og gransking",
+  "text": "Konflikter bringes ofte inn for domstolene eller voldgift dersom de ikke løses gjennom forhandlinger. Ofte vil imidlertid partene være tjent med å forsøke mekling før saken eventuelt bringes inn for domstolene/voldgift.",
+  "image": "/img/areas/mekling.jpg",
+  "count": 3,
+  "contacts": [
+   "alf-johan-knag",
+   "hilde-lund",
+   "ashild-floisand"
+  ]
+ },
+ {
+  "slug": "miljorett",
+  "name": "Miljørett",
+  "group": "Regulatorisk og offentlig",
+  "text": "Vårt team innen miljørett har langvarig praksis og erfaring med å bistå næringslivet innen dette området som er i stadig utvikling og blir mer komplekst for hvert år som går.",
+  "image": "/img/areas/miljorett.jpg",
+  "count": 3,
+  "contacts": [
+   "halfdan-mellbye",
+   "morten-hugo-berger",
+   "kari-selbekk-platou"
+  ]
+ },
+ {
+  "slug": "myndighetskontakt",
+  "name": "Myndighetskontakt",
+  "group": "Regulatorisk og offentlig",
+  "text": "Flere av våre advokater arbeider i spenningsfeltet mellom juss og myndighet til daglig, både overfor de regulatoriske myndigheter, direktorater, departement, regjering og storting. Advokatene kjenner myndighetene og myndighetsprosessene på ulike nivåer i forvaltningshierarkiet.",
+  "image": "/img/areas/myndighetskontakt.jpg",
+  "count": 1,
+  "contacts": [
+   "bjorn-stordrange"
+  ]
+ },
+ {
+  "slug": "naeringsliv-og-menneskerettigheter",
+  "name": "Næringsliv og menneskerettigheter",
+  "group": "Regulatorisk og offentlig",
+  "text": "Næringslivets menneskerettsansvar er et område som er stadig viktigere for alle våre klienter.",
+  "image": "/img/areas/naeringsliv-og-menneskerettigheter.jpg",
+  "count": 1,
+  "contacts": [
+   "maria-elena-kvalen"
+  ]
+ },
+ {
+  "slug": "offentlig-privat-samarbeid-ops",
+  "name": "Offentlig-privat samarbeid (OPS)",
+  "group": "Eiendom, bygg og infrastruktur",
+  "text": "Offentlig-privat samarbeid (OPS) er en gjennomføringsmodell som gjerne benyttes i store bygge- og infrastrukturprosjekter.",
+  "image": "/img/areas/offentlig-privat-samarbeid-ops.jpg",
+  "count": 0,
+  "contacts": []
+ },
+ {
+  "slug": "offentlige-anskaffelser",
+  "name": "Offentlige anskaffelser",
+  "group": "Regulatorisk og offentlig",
+  "text": "Offentlig sektor kjøper årlig inn varer og tjenester for rundt 740 milliarder kroner. Ved tildelingen av disse kontraktene er det både for oppdragsgivere og leverandører avgjørende å kunne støtte seg på kompetente juridiske rådgivere.",
+  "image": "/img/areas/offentlige-anskaffelser.jpg",
+  "count": 14,
+  "contacts": [
+   "eirik-vikan-rise",
+   "kjersti-holum-karlstrom",
+   "ashild-floisand",
+   "cicilie-sorum-gregoire"
+  ]
+ },
+ {
+  "slug": "personvern",
+  "name": "Personvern",
+  "group": "Regulatorisk og offentlig",
+  "text": "Ny teknologi har økt potensialet for å utnytte persondata til kommersielle og politiske formål. Samtidig er det sterke europeiske tradisjoner for at borgerne selv skal ha makten over egne persondata.",
+  "image": "/img/areas/personvern.jpg",
+  "count": 9,
+  "contacts": [
+   "katrine-malmer-hovik",
+   "petter-bjerke",
+   "stein-erik-jahr-dahl",
+   "kaja-skille-hestnes"
+  ]
+ },
+ {
+  "slug": "plan-og-bygningsrett",
+  "name": "Plan- og bygningsrett",
+  "group": "Regulatorisk og offentlig",
+  "text": "SANDS har flere advokater med spisskompetanse innenfor plan- og bygningsrett - et fagområde som har fått en stadig viktigere rolle i utviklingsprosjekter og eiendomstransaksjoner.",
+  "image": "/img/areas/plan-og-bygningsrett.jpg",
+  "count": 3,
+  "contacts": [
+   "sofia-bjorck",
+   "cicilie-sorum-gregoire",
+   "endre-odland-skogland"
+  ]
+ },
+ {
+  "slug": "proptech",
+  "name": "PropTech",
+  "group": "Eiendom, bygg og infrastruktur",
+  "text": "PropTech er en samlebetegnelse som favner alle teknologibaserte løsninger innen eiendomsbransjen, inkludert entreprisesektoren. De teknologiske løsningene kan bidra til forbedringer i måten eiendom og bygg- og anleggsprosjekter håndteres på, og kan som helhet ha store effekter innen disse bransjene.",
+  "image": "/img/areas/proptech.jpg",
+  "count": 1,
+  "contacts": [
+   "christian-hartmann"
+  ]
+ },
+ {
+  "slug": "prosedyre-og-tvistelosning",
+  "name": "Prosedyre og tvisteløsning",
+  "group": "Tvister og gransking",
+  "text": "SANDS har et av landets ledende miljøer for sivil prosedyre. Med 12 advokater med møterett i Høyesterett har firmaet bidratt til å drive norsk rettsutvikling gjennom mange viktige prinsipielle avgjørelser de siste årene.",
+  "image": "/img/areas/prosedyre-og-tvistelosning.jpg",
+  "count": 54,
+  "contacts": [
+   "alf-johan-knag",
+   "anders-lund",
+   "bjorn-stordrange",
+   "caterina-haland-gaeta"
+  ]
+ },
+ {
+  "slug": "restrukturering-og-insolvens",
+  "name": "Restrukturering og insolvens",
+  "group": "Transaksjoner og finans",
+  "text": "SANDS' restrukturerings- og insolvensgruppe bistår bedrifter i økonomiske vanskeligheter, med særlig fokus på strategisk rådgivning, restrukturering, refinansiering og kreditorforhandlinger.",
+  "image": "/img/areas/restrukturering-og-insolvens.jpg",
+  "count": 6,
+  "contacts": [
+   "andreas-fuglesang",
+   "tor-erik-heggoy",
+   "odd-moe",
+   "henrik-pettersen"
+  ]
+ },
+ {
+  "slug": "sanksjoner-og-eksportkontroll",
+  "name": "Sanksjoner og eksportkontroll",
+  "group": "Regulatorisk og offentlig",
+  "text": "Dagens internasjonale samfunn viser hvor viktig det er å ha oversikt over hvem man gjør forretninger med, og hvor eventuelle midler stammer fra.",
+  "image": "/img/areas/sanksjoner-og-eksportkontroll.jpg",
+  "count": 6,
+  "contacts": [
+   "marit-e-kirkhusmo",
+   "stein-hegdal",
+   "andreas-gothe-schultz",
+   "jacob-weidemann"
+  ]
+ },
+ {
+  "slug": "selskapsrett",
+  "name": "Selskapsrett",
+  "group": "Transaksjoner og finans",
+  "text": "Selskapsretten anses som et av de viktigste fundamentene innen forretningsjussen. Den selskapsrettslige lovgivningen gir et sett ytre rammer, hvor målet er i størst mulig grad å optimalisere og effektivisere eierskap til, og operativ drift av, selskaper innen det gitte …",
+  "image": "/img/areas/selskapsrett.jpg",
+  "count": 15,
+  "contacts": [
+   "alf-oystein-skudal",
+   "andreas-fuglesang",
+   "bjorn-ivar-bendiksen",
+   "erik-lind"
+  ]
+ },
+ {
+  "slug": "shipping-offshore-oljeservice",
+  "name": "Shipping, Offshore & Oljeservice",
+  "group": "Hav, energi og industri",
+  "text": "SANDS’ internasjonalt anerkjente Shipping, Offshore & Oljeservice-avdeling er en moderne prosjektrådgiver i en internasjonal bransje.",
+  "image": "/img/areas/shipping-offshore-oljeservice.jpg",
+  "count": 13,
+  "contacts": [
+   "anders-lund",
+   "guy-leonard",
+   "lars-berge-andersen",
+   "maren-strandevold"
+  ]
+ },
+ {
+  "slug": "sjomat",
+  "name": "Sjømat",
+  "group": "Hav, energi og industri",
+  "text": "Vi er en ledende juridisk rådgiver innen fiskeri og oppdrett. Begge næringene og deres verdikjeder er i rivende utvikling, og det kreves stadig stødigere juridisk rådgivning for å sikre vekst og utvikling.",
+  "image": "/img/areas/sjomat.jpg",
+  "count": 10,
+  "contacts": [
+   "bjorn-ivar-bendiksen",
+   "erik-meyer-lampe",
+   "halfdan-mellbye",
+   "kenneth-steffensen"
+  ]
+ },
+ {
+  "slug": "skatt-avgift",
+  "name": "Skatt & avgift",
+  "group": "Transaksjoner og finans",
+  "text": "Skatter og avgifter er sentralt for enhver næringsvirksomhet i Norge. Regelverket er komplekst og preges av stadige endringer, også i takt med en stadig økende globalisering og internasjonal handel.",
+  "image": "/img/areas/skatt-avgift.jpg",
+  "count": 6,
+  "contacts": [
+   "john-olav-auran",
+   "torgeir-fjeldskaar",
+   "ulf-h-sordal",
+   "andre-helle"
+  ]
+ },
+ {
+  "slug": "teknologi",
+  "name": "Teknologi",
+  "group": "Teknologi og immaterialrett",
+  "text": "SANDS er et av landets ledende juridiske fagmiljø innen teknologi og innovasjon. Vi har et tett samarbeid med en rekke universitetsmiljøer i Norge og deres teknologioverføringsenheter, inkubatorer og innovasjonsmiljø.",
+  "image": "/img/areas/teknologi.jpg",
+  "count": 5,
+  "contacts": [
+   "katrine-malmer-hovik",
+   "petter-bjerke",
+   "odd-moe",
+   "mona-holden"
+  ]
+ },
+ {
+  "slug": "voldgift",
+  "name": "Voldgift",
+  "group": "Tvister og gransking",
+  "text": "SANDS er et av Norges ledende advokatfirmaer innen voldgift, og bistår norske og internasjonale selskaper i komplekse kommersielle tvister på tvers av bransjer, markeder og jurisdiksjoner. Voldgift er ofte en foretrukket form for tvisteløsning i nasjonale og internasjonale kontraktsforhold.",
+  "image": "/img/areas/voldgift.jpg",
+  "count": 16,
+  "contacts": [
+   "alf-johan-knag",
+   "bjorn-stordrange",
+   "caterina-haland-gaeta",
+   "hege-birkeland-ersdal"
+  ]
+ },
+ {
+  "slug": "okokrim",
+  "name": "Økokrim",
+  "group": "Tvister og gransking",
+  "text": "Økokrimgruppen i SANDS er blant landets ledende ekspertmiljøer innen økonomisk kriminalitet. Firmaet har representert klienter i en rekke av Norges største og mest profilerte saker.",
+  "image": "/img/areas/okokrim.jpg",
+  "count": 2,
+  "contacts": [
+   "bjorn-stordrange",
+   "caterina-haland-gaeta"
+  ]
+ }
+]

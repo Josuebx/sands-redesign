@@ -1,0 +1,166 @@
+{
+ "offices": [
+  {
+   "city": "Oslo",
+   "image": "/img/site/off-oslo.jpg",
+   "text": "Sentralt mellom Nationaltheatret og Aker brygge. Firmaets hovedadministrasjon, møtefasiliteter og seminarlokaler godt egnet for voldgift.",
+   "count": 124
+  },
+  {
+   "city": "Bergen",
+   "image": "/img/site/off-bergen.jpg",
+   "text": "Et av regionens største og eldste advokatkontorer, etablert i 1948 og en del av SANDS siden 2009.",
+   "count": 35
+  },
+  {
+   "city": "Trondheim",
+   "image": "/img/site/off-trondheim.jpg",
+   "text": "Et sterkt og veletablert kontor i Midt-Norge, med særlig kompetanse innen bygg og entreprise, arbeidsrett og transaksjoner.",
+   "count": 14
+  },
+  {
+   "city": "Tromsø",
+   "image": "/img/site/off-tromso.jpg",
+   "text": "Lokal kunnskap om regionens næringsliv og offentlige virksomhet, med en solid klientportefølje i nord.",
+   "count": 22
+  },
+  {
+   "city": "Tønsberg",
+   "image": "/img/site/off-tonsberg.jpg",
+   "text": "Forretningsjuridiske tjenester til næringslivet i Vestfold og Telemark, og selskaper i Agder.",
+   "count": 16
+  },
+  {
+   "city": "Ålesund",
+   "image": "/img/site/off-alesund.jpg",
+   "text": "Bred bransjekunnskap og god kjennskap til næringslivet på Sunnmøre og i Midt-Norge.",
+   "count": 5
+  },
+  {
+   "city": "London",
+   "image": "/img/site/off-london.jpg",
+   "text": "I det historiske Royal Exchange i City of London. Firmaets første internasjonale kontor, åpnet i juli 2025.",
+   "count": 7
+  }
+ ],
+ "news": [
+  {
+   "date": "02.12.2026",
+   "cat": "Eiendom",
+   "title": "Ny dom om kommunalt ledningsbrudd: 10 cm kan avgjøre om du får erstatning for varelageret",
+   "image": "/img/site/news1.jpg"
+  },
+  {
+   "date": "30.11.2026",
+   "cat": "Shipping, Offshore & Oljeservice",
+   "title": "ON THE HORIZON 2026 | Current Affairs: Why Electric Shipping Needs Ports, Grids and Patient Contracts",
+   "image": "/img/site/news2.jpg"
+  },
+  {
+   "date": "12.11.2026",
+   "cat": "Fornybar energi",
+   "title": "Regjeringen varsler konsesjonsordning for datasentre",
+   "image": "/img/site/news3.jpg"
+  },
+  {
+   "date": "11.11.2026",
+   "cat": "Fornybar energi",
+   "title": "Energidepartementet foreslår lovendringer for raskere utbygging av kraft og strømnett",
+   "image": "/img/site/news4.jpg"
+  }
+ ],
+ "seminars": [
+  {
+   "day": "03",
+   "month": "des",
+   "cat": "Offentlige anskaffelser",
+   "city": "Tønsberg",
+   "title": "Nytt og nyttig i anskaffelsesretten i 2026"
+  },
+  {
+   "day": "10",
+   "month": "des",
+   "cat": "Voldgift",
+   "city": "Oslo",
+   "title": "YAPNs voldgiftsprogram"
+  },
+  {
+   "day": "16",
+   "month": "des",
+   "cat": "Arbeidsrett",
+   "city": "HR-nettverk",
+   "title": "Overtid for deltidsansatte – står arbeidsgivere foran en kostnadsbombe?"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Advokat | Advokatfullmektig | IPT",
+   "place": "Oslo"
+  },
+  {
+   "title": "Åpen søknad",
+   "place": "Alle kontorer"
+  },
+  {
+   "title": "Åpen søknad",
+   "place": "London"
+  },
+  {
+   "title": "SANDS' traineeprogram",
+   "place": "Studenter"
+  }
+ ],
+ "homeAreas": [
+  "sanksjoner-og-eksportkontroll",
+  "eu-eos-og-konkurranserett",
+  "m-a",
+  "bank-og-finans",
+  "shipping-offshore-oljeservice",
+  "fiskeri-og-oppdrett",
+  "gransking",
+  "kapitalforvaltning-og-private-equity",
+  "entreprise",
+  "prosedyre-og-tvistelosning",
+  "teknologi",
+  "offentlige-anskaffelser",
+  "forsikring-erstatning-og-ansvar",
+  "immaterialrett",
+  "skatt-avgift",
+  "selskapsrett",
+  "compliance-og-risk-management",
+  "okokrim",
+  "miljorett",
+  "eiendom"
+ ],
+ "interests": [
+  "Bank og finans",
+  "Compliance og Risk management",
+  "Defence & Security",
+  "Eiendom",
+  "Entreprise",
+  "EU, EØS og konkurranserett",
+  "Fiskeri og oppdrett",
+  "Fornybar energi",
+  "Forsikring, Erstatning og Ansvar",
+  "German Desk",
+  "Gransking",
+  "Immaterialrett",
+  "M&A",
+  "Miljørett",
+  "Myndighetskontakt",
+  "Offentlige anskaffelser",
+  "Personvern",
+  "Restrukturering og insolvens",
+  "Selskapsrett",
+  "Shipping, Offshore & Oljeservice",
+  "Sjømat",
+  "Skatt & avgift",
+  "Teknologi",
+  "Voldgift"
+ ],
+ "stats": {
+  "people": 221,
+  "partners": 60,
+  "lawyers": 155
+ }
+}

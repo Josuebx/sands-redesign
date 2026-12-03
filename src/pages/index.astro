@@ -1,0 +1,516 @@
+---
+import Base from '../layouts/Base.astro';
+import Isotype from '../components/Isotype.astro';
+import site from '../data/site.json';
+import areas from '../data/areas.json';
+import groups from '../data/groups.json';
+
+const bySlug = Object.fromEntries(areas.map((a) => [a.slug, a]));
+const homeAreas = site.homeAreas.map((s) => bySlug[s]).filter(Boolean);
+const finderAreas = [...areas].filter((a) => a.count > 0).sort((a, b) => a.name.localeCompare(b.name, 'nb'));
+const arrowSvg = `<svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M0 6h14.5M9.5 1l5 5-5 5" stroke="currentColor" stroke-width="1.3"/></svg>`;
+const [oslo, ...otherOffices] = site.offices;
+---
+<Base title="SANDS Advokatfirma – Et av Norges største fullservice advokatfirmaer">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">SANDS Advokatfirma</p>
+          <h1 class="display reveal" data-d="1">Et av Norges største <em>fullservice</em> advokatfirmaer.</h1>
+        </div>
+        <div class="hero-side reveal" data-d="2">
+          <p class="lead">Vi bistår store og mellomstore klienter og vekstselskaper i Norge og utlandet – i team på tvers av alle våre kontorer.</p>
+
+          <form class="finder" action="/vare-medarbeidere" method="get">
+            <p class="finder-title">Finn riktig advokat</p>
+            <div class="finder-row">
+              <label class="sr-only" for="f-omrade">Kompetanseområde</label>
+              <select id="f-omrade" name="omrade" class="select">
+                <option value="">Alle kompetanseområder</option>
+                {finderAreas.map((a) => <option value={a.name}>{a.name}</option>)}
+              </select>
+              <label class="sr-only" for="f-kontor">Kontor</label>
+              <select id="f-kontor" name="kontor" class="select">
+                <option value="">Alle kontorer</option>
+                {site.offices.map((o) => <option value={o.city}>{o.city}</option>)}
+              </select>
+              <button class="btn finder-btn" type="submit">Søk <span class="arr" set:html={arrowSvg} /></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="hero-media media reveal">
+        <video autoplay muted loop playsinline preload="metadata" poster="/video/hero-poster.jpg" aria-label="Luftfoto av Oslo">
+          <source src="/video/hero.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALL -->
+  <section class="stats">
+    <div class="wrap"><div class="stats-grid">
+      <div class="stat reveal"><p class="stat-n serif"><span data-count={site.stats.people}>{site.stats.people}</span></p><p class="stat-l">medarbeidere</p></div>
+      <div class="stat reveal" data-d="1"><p class="stat-n serif"><span data-count={site.stats.partners}>{site.stats.partners}</span></p><p class="stat-l">partnere</p></div>
+      <div class="stat reveal" data-d="2"><p class="stat-n serif"><span data-count={site.offices.length}>{site.offices.length}</span></p><p class="stat-l">kontorer i Norge og London</p></div>
+      <div class="stat reveal" data-d="3"><p class="stat-n serif"><span data-count={areas.length}>{areas.length}</span></p><p class="stat-l">kompetanseområder og desker</p></div>
+    </div></div>
+  </section>
+
+  <!-- INNGANGER -->
+  <section class="section entries">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal">Slik kan vi hjelpe</p>
+          <h2 class="h2 reveal" data-d="1">Riktig kompetanse, raskt – uansett hvor du er.</h2>
+        </div>
+        <p class="lead reveal" data-d="2">Start med det du vet: hvem du trenger, hva saken gjelder, eller hvor du holder til.</p>
+      </div>
+      <div class="entry-grid">
+        <a href="/vare-medarbeidere" class="entry reveal">
+          <div class="media entry-img"><img src="/img/site/team1.jpg" alt="Advokater i SANDS i samtale" loading="lazy" /></div>
+          <div class="entry-body">
+            <span class="entry-k">01 — Våre medarbeidere</span>
+            <h3 class="h3">Ett team på over 220 medarbeidere</h3>
+            <p class="muted">Søk på navn, kontor, rolle eller fagområde.</p>
+          </div>
+          <span class="sq-arrow" set:html={arrowSvg} />
+        </a>
+        <a href="/kompetanseomrader" class="entry reveal" data-d="1">
+          <div class="media entry-img"><img src="/img/site/oslo-aud.jpg" alt="Auditoriet ved SANDS' Oslo-kontor" loading="lazy" /></div>
+          <div class="entry-body">
+            <span class="entry-k">02 — Kompetanseområder</span>
+            <h3 class="h3">Dekker alle forretningsjuridiske fagområder</h3>
+            <p class="muted">Fra M&A og entreprise til gransking og voldgift.</p>
+          </div>
+          <span class="sq-arrow" set:html={arrowSvg} />
+        </a>
+        <a href="#kontorer" class="entry reveal" data-d="2">
+          <div class="media entry-img"><img src="/img/site/off-bergen.jpg" alt="SANDS' kontor i Bergen" loading="lazy" /></div>
+          <div class="entry-body">
+            <span class="entry-k">03 — Våre kontorer</span>
+            <h3 class="h3">Vi bistår på tvers av alle våre kontorer</h3>
+            <p class="muted">Seks kontorer i Norge og ett i City of London.</p>
+          </div>
+          <span class="sq-arrow" set:html={arrowSvg} />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AKTUELL SAK -->
+  <section class="feature">
+    <div class="wrap feature-grid">
+      <div class="media feature-img reveal"><img src="/img/site/norsk-tipping.jpg" alt="Advokat i SANDS" loading="lazy" /></div>
+      <div class="feature-copy reveal" data-d="1">
+        <p class="eyebrow">Aktuelt</p>
+        <h2 class="h2">Gruppesøksmål mot Norsk Tipping – forlik inngått</h2>
+        <p class="lead">Forlik ble formelt inngått 14. august 2026. Saken løses uten rettssak, og Norsk Tipping gjennomfører nye trekninger som kompenserer for feilene i tidligere trekninger.</p>
+        <Isotype class="feature-iso" outline />
+      </div>
+    </div>
+  </section>
+
+  <!-- KOMPETANSEOMRÅDER -->
+  <section class="section areas" id="omrader">
+    <div class="wrap areas-grid">
+      <div class="areas-aside">
+        <div class="areas-sticky">
+          <p class="eyebrow reveal">Våre kompetanseområder</p>
+          <h2 class="h2 reveal" data-d="1">Dybde i faget. Bredde i teamet.</h2>
+          <p class="lead reveal" data-d="2">Våre spesialister jobber på tvers av fagområder og kontorer, slik at du får hele kompetansen – ikke bare én advokat.</p>
+          <div class="areas-preview media reveal" data-d="2" aria-hidden="true">
+            {homeAreas.map((a, i) => a.image && <img src={a.image} alt="" loading="lazy" data-preview={a.slug} class:list={{ on: i === 0 }} />)}
+          </div>
+          <a href="/kompetanseomrader" class="btn reveal">Se alle {areas.length} kompetanseområder <span class="arr" set:html={arrowSvg} /></a>
+        </div>
+      </div>
+      <ol class="area-list">
+        {homeAreas.map((a, i) => (
+          <li class="reveal">
+            <a href={`/kompetanseomrader#${a.slug}`} class="area-row" data-area={a.slug}>
+              <span class="area-i">{String(i + 1).padStart(2, '0')}</span>
+              <span class="area-name serif">{a.name}</span>
+              <span class="area-meta">{a.count === 1 ? '1 medarbeider' : a.count > 0 ? `${a.count} medarbeidere` : a.group}</span>
+              <span class="area-arr" set:html={arrowSvg} />
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- LØPENDE BÅND -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      {[0, 1].map(() => (
+        <div class="ticker-set">
+          {site.offices.map((o) => (<><span class="serif">{o.city}</span><Isotype class="ticker-iso" /></>))}
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <!-- KONTORER -->
+  <section class="section offices" id="kontorer">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal">Våre kontorer</p>
+          <h2 class="h2 reveal" data-d="1">Vi bistår våre kunder på tvers av alle våre kontorer.</h2>
+        </div>
+        <p class="lead reveal" data-d="2">Lokal tilstedeværelse og kjennskap til næringslivet i regionen – med et landsdekkende firma i ryggen.</p>
+      </div>
+      <div class="off-grid">
+        <article class="off off-main reveal">
+          <div class="media off-img"><img src={oslo.image} alt={`SANDS' kontor i ${oslo.city}`} loading="lazy" /></div>
+          <div class="off-body">
+            <div class="off-top"><h3 class="h3">{oslo.city}</h3><span class="off-count">{oslo.count} medarbeidere</span></div>
+            <p class="muted">{oslo.text}</p>
+            <a class="link" href={`/vare-medarbeidere?kontor=${oslo.city}`}>Se medarbeidere i {oslo.city} <span class="arr">→</span></a>
+          </div>
+        </article>
+        {otherOffices.map((o, i) => (
+          <article class="off reveal" data-d={String((i % 3) + 1)}>
+            <div class="media off-img"><img src={o.image} alt={`SANDS' kontor i ${o.city}`} loading="lazy" /></div>
+            <div class="off-body">
+              <div class="off-top"><h3 class="h3">{o.city}</h3><span class="off-count">{o.count}</span></div>
+              <p class="muted off-txt">{o.text}</p>
+              <a class="link" href={`/vare-medarbeidere?kontor=${encodeURIComponent(o.city)}`}>Se medarbeidere <span class="arr">→</span></a>
+            </div>
+          </article>
+        ))}
+        <a href="/vare-medarbeidere" class="off-cta reveal">
+          <Isotype class="off-cta-iso" outline />
+          <p class="eyebrow on-dark">Finn din kontaktperson</p>
+          <p class="serif off-cta-t">Seks kontorer i Norge. Ett i City of London. Ett team.</p>
+          <span class="off-cta-l">Se alle {site.stats.people} medarbeidere <span set:html={arrowSvg} /></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GERMAN DESK -->
+  <section class="desk">
+    <Isotype class="desk-iso" outline />
+    <div class="wrap desk-grid">
+      <div class="desk-quote reveal">
+        <p class="eyebrow on-dark">German Desk</p>
+        <blockquote class="serif">«SANDS har i en årrekke bistått norske selskaper som har eller som ønsker å etablere virksomhet i Tyskland, Østerrike eller Sveits.»</blockquote>
+        <p class="desk-sub">Advokatene i vår German Desk behersker tysk flytende og har god kjennskap til tysk forretningskultur.</p>
+      </div>
+      <ul class="desk-list reveal" data-d="1">
+        {['german-desk', 'africa-desk', 'global-construction-desk'].map((s) => (
+          <li><a href={`/kompetanseomrader#${s}`}><span class="serif">{bySlug[s].name}</span><span class="desk-arr" set:html={arrowSvg} /></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- NYHETER + SEMINARER -->
+  <section class="section news">
+    <div class="wrap news-grid">
+      <div>
+        <div class="col-head">
+          <p class="eyebrow reveal">Siste nytt fra SANDS</p>
+          <h2 class="h2 reveal" data-d="1">Aktuelt</h2>
+        </div>
+        <div class="news-list">
+          {site.news.map((n, i) => (
+            <article class:list={['news-card reveal', { lead: i === 0 }]} data-d={String(i % 2)}>
+              <div class="media news-img"><img src={n.image} alt="" loading="lazy" /></div>
+              <div class="news-body">
+                <p class="news-meta"><span>{n.date}</span><span class="dot" aria-hidden="true"></span><span>{n.cat}</span></p>
+                <h3 class="news-title serif">{n.title}</h3>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+      <aside class="sem">
+        <div class="col-head">
+          <p class="eyebrow reveal">Kommende seminarer</p>
+          <h2 class="h2 reveal" data-d="1">Seminarer</h2>
+        </div>
+        <ul class="sem-list">
+          {site.seminars.map((s, i) => (
+            <li class="sem-item reveal" data-d={String(i)}>
+              <div class="sem-date"><span class="serif">{s.day}</span><small>{s.month}</small></div>
+              <div>
+                <p class="sem-meta">{s.city} · {s.cat}</p>
+                <p class="sem-title serif">{s.title}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div class="podcast reveal">
+          <Isotype class="podcast-iso" outline />
+          <p class="eyebrow">Podkast og blogger</p>
+          <p class="serif podcast-t">Lytt til SANDS-podkasten, eller les fagbloggene Byggejuss og Fiskejuss.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- KARRIERE -->
+  <section class="career">
+    <div class="wrap career-grid">
+      <div class="media career-img reveal"><img src="/img/site/career.jpg" alt="Medarbeider i SANDS" loading="lazy" /></div>
+      <div class="career-copy reveal" data-d="1">
+        <p class="eyebrow">Karrieremuligheter</p>
+        <h2 class="h2">Vi er alltid på jakt etter dyktige medarbeidere.</h2>
+        <ul class="jobs">
+          {site.jobs.map((j) => (
+            <li class="job"><span class="job-t">{j.title}</span><span class="job-p">{j.place}</span></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- NYHETSBREV -->
+  <section class="section nl">
+    <div class="wrap nl-grid">
+      <div>
+        <p class="eyebrow reveal">Nyhetsbrev</p>
+        <h2 class="h2 reveal" data-d="1">Vil du være først ute med å få vite om nytt fra SANDS?</h2>
+      </div>
+      <form class="nl-form reveal" data-d="2" id="nl-form" novalidate>
+        <div class="nl-fields">
+          <div class="field"><label for="nl-fn">Fornavn</label><input class="input" id="nl-fn" required autocomplete="given-name" /></div>
+          <div class="field"><label for="nl-ln">Etternavn</label><input class="input" id="nl-ln" required autocomplete="family-name" /></div>
+          <div class="field"><label for="nl-co">Selskap</label><input class="input" id="nl-co" autocomplete="organization" /></div>
+          <div class="field"><label for="nl-em">E-post</label><input class="input" id="nl-em" type="email" required autocomplete="email" /></div>
+        </div>
+        <fieldset class="nl-int">
+          <legend class="lbl">Velg interesseområder <span id="nl-c">(0 valgt)</span></legend>
+          <div class="chips">
+            {site.interests.map((t) => <label class="chip"><input type="checkbox" value={t} /><span>{t}</span></label>)}
+          </div>
+        </fieldset>
+        <div class="nl-actions">
+          <button class="btn" type="submit">Meld meg på nyhetsbrev <span class="arr" set:html={arrowSvg} /></button>
+          <p class="nl-msg" id="nl-msg" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* HERO */
+  .hero { padding-top: clamp(48px, 7vw, 104px); }
+  .hero-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: end; padding-bottom: clamp(40px, 5vw, 64px); }
+  .hero-copy { grid-column: 1 / span 7; }
+  .hero-copy .eyebrow { margin-bottom: 28px; }
+  .hero-copy h1 em { font-style: italic; color: var(--slate); }
+  .hero-side { grid-column: 9 / span 4; display: grid; gap: 28px; }
+  .finder { background: var(--white); padding: 22px; box-shadow: 0 0 0 1px var(--line); }
+  .finder-title { font-size: 12px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
+  .finder-title::before { content: ""; width: 8px; height: 8px; background: var(--slate); }
+  .finder-row { display: grid; gap: 10px; }
+  .finder .select { background-color: var(--cream); border-color: transparent; }
+  .finder-btn { justify-content: space-between; }
+  .hero-media { aspect-ratio: 21 / 9; }
+  @media (max-width: 1000px) {
+    .hero-copy, .hero-side { grid-column: 1 / -1; }
+    .hero-media { aspect-ratio: 16 / 10; }
+  }
+
+  /* TALL */
+  .stats { padding-block: clamp(40px, 5vw, 64px) 0; }
+  .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+  .stat { padding: 28px 24px 0 0; border-right: 1px solid var(--line); }
+  .stat + .stat { padding-left: 28px; }
+  .stat:last-child { border-right: 0; }
+  .stat-n { font-size: clamp(48px, 5.6vw, 84px); line-height: 1; letter-spacing: -.03em; }
+  .stat-l { margin-top: 10px; color: var(--ink-2); font-size: 15px; }
+  @media (max-width: 760px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } .stat { padding: 24px 12px 24px 0 !important; border-right: 0; border-bottom: 1px solid var(--line); } .stat:nth-child(odd) { border-right: 1px solid var(--line); } .stat:nth-child(even) { padding-left: 20px !important; } }
+
+  /* INNGANGER */
+  .entry-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .entry { position: relative; display: grid; grid-template-rows: auto 1fr; background: var(--white); transition: background .4s var(--ease); }
+  .entry-img { aspect-ratio: 4 / 3; }
+  .entry-body { padding: 26px 26px 88px; display: grid; gap: 12px; align-content: start; }
+  .entry-k { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .entry .sq-arrow { position: absolute; left: 26px; bottom: 26px; }
+  .entry:hover img { transform: scale(1.045); }
+  .entry:hover .sq-arrow { background: var(--ink); color: var(--cream); box-shadow: inset 0 0 0 1px var(--ink); }
+  .entry:hover .sq-arrow :global(svg) { transform: translateX(3px); }
+  @media (max-width: 900px) { .entry-grid { grid-template-columns: 1fr; } }
+
+  /* AKTUELL SAK */
+  .feature { background: var(--beige); }
+  .feature-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 0; padding-inline: 0; }
+  .feature-img { aspect-ratio: 4 / 3.4; }
+  .feature-copy { position: relative; overflow: hidden; display: grid; align-content: center; gap: 22px; padding: clamp(40px, 6vw, 96px); }
+  .feature-copy .h2 { max-width: 14ch; }
+  :global(.feature-iso) { position: absolute; right: -44px; top: -44px; width: 200px; color: var(--slate); opacity: .3; }
+  @media (max-width: 900px) { .feature-grid { grid-template-columns: 1fr; } }
+
+  /* KOMPETANSEOMRÅDER */
+  .areas-grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); }
+  .areas-sticky { position: sticky; top: calc(var(--header-h) + 32px); display: grid; gap: 24px; justify-items: start; }
+  .areas-preview { width: 100%; aspect-ratio: 4 / 3; }
+  .areas-preview img { position: absolute; inset: 0; opacity: 0; transform: scale(1.04); transition: opacity .6s var(--ease), transform 1.2s var(--ease-out); }
+  .areas-preview img.on { opacity: 1; transform: none; }
+  .area-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); counter-reset: a; }
+  .area-row { position: relative; display: grid; grid-template-columns: 44px 1fr auto 28px; align-items: center; gap: 16px; padding: 20px 8px; border-bottom: 1px solid var(--line); isolation: isolate; }
+  .area-row::before { content: ""; position: absolute; inset: 0; background: var(--white); z-index: -1; transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--ease-out); }
+  .area-row:hover::before, .area-row:focus-visible::before { transform: scaleY(1); }
+  .area-i { font-size: 12px; color: var(--ink-3); letter-spacing: .08em; padding-left: 8px; }
+  .area-name { font-size: clamp(22px, 2vw, 30px); line-height: 1.15; transition: transform .45s var(--ease-out); }
+  .area-row:hover .area-name { transform: translateX(8px); }
+  .area-meta { font-size: 13px; color: var(--ink-2); }
+  .area-arr { opacity: 0; transform: translateX(-8px); transition: opacity .3s, transform .4s var(--ease-out); color: var(--slate); }
+  .area-row:hover .area-arr { opacity: 1; transform: none; }
+  @media (max-width: 1000px) { .areas-grid { grid-template-columns: 1fr; } .areas-sticky { position: static; } .areas-preview { display: none; } .area-meta { display: none; } .area-row { grid-template-columns: 36px 1fr 20px; } .area-arr { opacity: 1; transform: none; } }
+
+  /* LØPENDE BÅND – fast loop */
+  .ticker { overflow: hidden; border-block: 1px solid var(--line); padding-block: 26px; background: var(--cream); }
+  .ticker-track { display: flex; width: max-content; animation: tick 48s linear infinite; }
+  .ticker:hover .ticker-track { animation-play-state: paused; }
+  .ticker-set { display: flex; align-items: center; gap: 44px; padding-right: 44px; }
+  .ticker-set .serif { font-size: clamp(36px, 4.4vw, 64px); line-height: 1; white-space: nowrap; color: var(--ink); }
+  :global(.ticker-iso) { width: 26px; color: var(--slate); }
+  @keyframes tick { to { transform: translateX(-50%); } }
+
+  /* KONTORER */
+  .off-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .off { display: grid; grid-template-rows: auto 1fr; background: var(--white); }
+  .off-main { grid-column: span 2; grid-row: span 2; }
+  .off-img { aspect-ratio: 4 / 3; }
+  .off-main .off-img { aspect-ratio: auto; height: 100%; min-height: 360px; }
+  .off-main { grid-template-rows: 1fr auto; }
+  .off-body { padding: 22px; display: grid; gap: 12px; align-content: start; }
+  .off-main .off-body { padding: 28px; }
+  .off-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .off-count { font-size: 13px; color: var(--ink-2); white-space: nowrap; }
+  .off-count::before { content: ""; display: inline-block; width: 6px; height: 6px; background: var(--slate); margin-right: 8px; vertical-align: middle; }
+  .off-txt { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .off .link { justify-self: start; margin-top: 4px; font-size: 14px; }
+  .off:hover img { transform: scale(1.04); }
+  .off-cta { position: relative; overflow: hidden; grid-column: span 2; display: grid; align-content: space-between; gap: 28px; padding: 32px; background: var(--slate); color: var(--cream); min-height: 260px; }
+  .off-cta-t { font-size: clamp(26px, 2.4vw, 36px); line-height: 1.15; max-width: 18ch; position: relative; }
+  .off-cta-l { position: relative; display: inline-flex; align-items: center; gap: 12px; font-weight: 500; font-size: 15px; }
+  .off-cta-l :global(svg) { transition: transform .35s var(--ease); }
+  .off-cta:hover .off-cta-l :global(svg) { transform: translateX(5px); }
+  :global(.off-cta-iso) { position: absolute; right: -30px; bottom: -30px; width: 210px; color: var(--cream); opacity: .22; transition: transform 1.2s var(--ease-out), opacity .6s; }
+  .off-cta:hover :global(.off-cta-iso) { transform: rotate(-6deg) scale(1.05); opacity: .34; }
+  @media (max-width: 1100px) { .off-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) { .off-grid { grid-template-columns: 1fr; } .off-cta { grid-column: auto; } .off-main { grid-column: auto; grid-row: auto; } .off-main .off-img { min-height: 0; aspect-ratio: 4/3; } }
+
+  /* GERMAN DESK */
+  .desk { position: relative; overflow: hidden; background: var(--slate); color: var(--cream); padding-block: clamp(80px, 10vw, 140px); }
+  :global(.desk-iso) { position: absolute; left: -120px; top: 50%; width: 520px; transform: translateY(-50%); color: var(--cream); opacity: .16; animation: drift 24s ease-in-out infinite alternate; }
+  @keyframes drift { to { transform: translateY(-46%) rotate(-4deg); } }
+  .desk-grid { position: relative; display: grid; grid-template-columns: 7fr 4fr; gap: clamp(32px, 7vw, 112px); align-items: end; }
+  .desk-quote { display: grid; gap: 28px; }
+  .desk-quote blockquote { margin: 0; font-size: clamp(28px, 3.2vw, 46px); line-height: 1.2; letter-spacing: -.014em; }
+  .desk-sub { color: rgba(246,244,240,.72); max-width: 52ch; }
+  .desk-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-light); }
+  .desk-list a { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line-light); font-size: 24px; transition: padding .4s var(--ease-out); }
+  .desk-list a:hover { padding-left: 10px; }
+  .desk-arr { display: inline-flex; transition: transform .35s var(--ease); }
+  .desk-list a:hover .desk-arr { transform: translateX(4px); }
+  @media (max-width: 900px) { .desk-grid { grid-template-columns: 1fr; } :global(.desk-iso) { display: none; } }
+
+  /* NYHETER */
+  .news-grid { display: grid; grid-template-columns: 8fr 4fr; gap: clamp(32px, 5vw, 72px); }
+  .col-head { margin-bottom: 36px; display: grid; gap: 16px; }
+  .news-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 24px; }
+  .news-card { display: grid; gap: 16px; align-content: start; }
+  .news-card.lead { grid-column: 1 / -1; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; }
+  .news-img { aspect-ratio: 16 / 10; }
+  .news-meta { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--ink-2); }
+  .dot { width: 4px; height: 4px; background: var(--ink-3); }
+  .news-title { font-size: 20px; line-height: 1.25; margin-top: 8px; }
+  .news-card.lead .news-title { font-size: clamp(26px, 2.4vw, 34px); }
+  .news-card:hover img { transform: scale(1.04); }
+  .sem { display: grid; align-content: start; }
+  .sem-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .sem-item { display: grid; grid-template-columns: 72px 1fr; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--line); transition: background .3s; }
+  .sem-date { display: grid; place-items: center; align-content: center; height: 72px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); transition: background .3s, color .3s; }
+  .sem-item:hover .sem-date { background: var(--slate); color: var(--cream); }
+  .sem-date .serif { font-size: 30px; line-height: 1; }
+  .sem-date small { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+  .sem-meta { font-size: 13px; color: var(--ink-2); margin-bottom: 6px; }
+  .sem-title { font-size: 20px; line-height: 1.25; }
+  .podcast { position: relative; overflow: hidden; margin-top: 32px; padding: 28px; background: var(--mist); display: grid; gap: 14px; }
+  .podcast-t { font-size: 22px; line-height: 1.25; max-width: 18ch; }
+  :global(.podcast-iso) { position: absolute; right: -24px; bottom: -24px; width: 120px; color: var(--slate); opacity: .45; }
+  @media (max-width: 1000px) { .news-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) { .news-list { grid-template-columns: 1fr; } .news-card.lead { grid-template-columns: 1fr; } }
+
+  /* KARRIERE */
+  .career { background: var(--beige); }
+  .career-grid { display: grid; grid-template-columns: 1fr 1fr; padding-inline: 0; }
+  .career-img { aspect-ratio: 4 / 4.4; }
+  .career-copy { display: grid; align-content: center; gap: 24px; padding: clamp(40px, 6vw, 96px); }
+  .jobs { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line-strong); }
+  .job { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line-strong); }
+  .job-t { font-weight: 500; }
+  .job-p { color: var(--ink-2); font-size: 14px; }
+  @media (max-width: 900px) { .career-grid { grid-template-columns: 1fr; } }
+
+  /* NYHETSBREV */
+  .nl-grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); }
+  .nl-grid .eyebrow { margin-bottom: 22px; }
+  .nl-form { display: grid; gap: 28px; }
+  .nl-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .nl-int { border: 0; padding: 0; margin: 0; }
+  .nl-int .lbl { font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip input { position: absolute; opacity: 0; pointer-events: none; }
+  .chip span { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; font-size: 14px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); cursor: pointer; transition: background .25s, color .25s, box-shadow .25s; }
+  .chip span::before { content: ""; width: 7px; height: 7px; box-shadow: inset 0 0 0 1px var(--ink-3); transition: background .25s, box-shadow .25s; }
+  .chip:hover span { box-shadow: inset 0 0 0 1px var(--ink); }
+  .chip input:checked + span { background: var(--slate); color: var(--cream); box-shadow: inset 0 0 0 1px var(--slate); }
+  .chip input:checked + span::before { background: var(--cream); box-shadow: none; }
+  .chip input:focus-visible + span { outline: 2px solid var(--slate); outline-offset: 2px; }
+  .nl-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .nl-msg { font-size: 14px; color: var(--slate); }
+  .nl-msg.err { color: #9b2c2c; }
+  @media (max-width: 900px) { .nl-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .nl-fields { grid-template-columns: 1fr; } }
+</style>
+
+<script>
+  // Forhåndsvisning av bilde ved hover på kompetanseområder
+  const imgs = [...document.querySelectorAll<HTMLImageElement>('[data-preview]')];
+  document.querySelectorAll<HTMLElement>('[data-area]').forEach((row) => {
+    const show = () => imgs.forEach((i) => i.classList.toggle('on', i.dataset.preview === row.dataset.area));
+    row.addEventListener('mouseenter', show); row.addEventListener('focus', show);
+  });
+
+  // Tellere
+  const fmt = (n: number) => n.toLocaleString('nb-NO');
+  const cio = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return; cio.unobserve(e.target);
+    const el = e.target as HTMLElement; const to = Number(el.dataset.count); const t0 = performance.now();
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const step = (t: number) => { const p = Math.min(1, (t - t0) / 1400); el.textContent = fmt(Math.round(to * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), { threshold: .6 });
+  document.querySelectorAll('[data-count]').forEach((el) => cio.observe(el));
+
+  // Nyhetsbrev (demo)
+  const form = document.getElementById('nl-form') as HTMLFormElement;
+  const msg = document.getElementById('nl-msg')!;
+  const cnt = document.getElementById('nl-c')!;
+  form.addEventListener('change', () => { cnt.textContent = `(${form.querySelectorAll('.chip input:checked').length} valgt)`; });
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const req = [...form.querySelectorAll<HTMLInputElement>('input[required]')];
+    const bad = req.find((i) => !i.value.trim() || (i.type === 'email' && !/^\S+@\S+\.\S+$/.test(i.value)));
+    if (bad) { msg.textContent = 'Fyll inn fornavn, etternavn og en gyldig e-postadresse.'; msg.classList.add('err'); bad.focus(); return; }
+    msg.classList.remove('err'); msg.textContent = 'Takk for din påmelding. Klikk på lenken i e-posten vi sender deg for å bekrefte.'; form.reset(); cnt.textContent = '(0 valgt)';
+  });
+</script>
